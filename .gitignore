@@ -1,0 +1,6 @@
+.DS_Store
+
+# Secrets: only the template is tracked
+.env
+.env.*
+!.env.example
