@@ -25,6 +25,7 @@ I am a final-year engineering student, graduating in 2027. I enjoy turning data 
 | Healthcare AI | [**SinaDiag**](https://github.com/soummarin/SinaDiag) | Clinical decision-support prototype with chest X-ray classification and a bilingual assistant | 0.976 ROC-AUC on chest X-rays |
 | Cybersecurity | [**GraphGuard AI**](https://github.com/soummarin/graph-based-intrusion-detection) | Network intrusion detection with graph neural networks and a web platform | 0.997 PR-AUC on web attacks unseen in training |
 | Cybersecurity | [**DeepGuard**](https://github.com/soummarin/url_detector) | Malicious URL detection, with 11 algorithms compared | 97.6% F1 with LightGBM |
+| Document AI | [**DocuLens**](https://github.com/soummarin/doculens) | Local app that reads documents in English, French and Arabic and shows the source of every value | F1 from 0.62 to 0.77 on 80 unseen contracts |
 | NLP & RAG | [**Hotel Chatbot**](https://github.com/soummarin/hotel-chatbot) | RAG concierge for several hotels in French, English and Arabic | Data isolation between hotels, covered by tests |
 | Computer vision | [**Quizor (Pocket OMR)**](https://github.com/soummarin/pocket-omr-backend) | Co-developed exam grading system that works from a phone photo | 98.4% test accuracy for the bubble classifier |
 | Computer vision | [**Satellite Image Analysis**](https://github.com/soummarin/satellite-image-analysis) | Land cover classification from Sentinel-2 images | 0.882 macro F1, mean of 3 seeds |
